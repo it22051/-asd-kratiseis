@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Αναζήτηση αιθουσών | Πανεπιστημιακή βιβλιοθήκη</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="search">
+  <header>
+    <p>Πανεπιστημιακή βιβλιοθήκη</p>
+    <nav aria-label="Κύρια πλοήγηση">
+      <a href="index.html" aria-current="page">Αναζήτηση αιθουσών</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Αίθουσες μελέτης</h1>
+    <p>Επίλεξε ημερομηνία, ώρες και αριθμό ατόμων για να βρεις διαθέσιμη αίθουσα.</p>
+    <form id="search" novalidate>
+      <p>Όλα τα πεδία είναι υποχρεωτικά.</p>
+      <div class="fields">
+        <div>
+          <label for="date">Ημερομηνία</label>
+          <input id="date" type="date" required aria-describedby="date-error">
+          <p class="error" id="date-error"></p>
+        </div>
+        <div>
+          <label for="start">Ώρα έναρξης</label>
+          <input id="start" type="time" required aria-describedby="start-error">
+          <p class="error" id="start-error"></p>
+        </div>
+        <div>
+          <label for="end">Ώρα λήξης</label>
+          <input id="end" type="time" required aria-describedby="end-error">
+          <p class="error" id="end-error"></p>
+        </div>
+        <div>
+          <label for="people">Αριθμός ατόμων</label>
+          <input id="people" type="number" min="1" max="8" step="1" required
+                 aria-describedby="people-hint people-error">
+          <p class="field-hint" id="people-hint">Από 1 έως 8 άτομα.</p>
+          <p class="error" id="people-error"></p>
+        </div>
+      </div>
+      <button type="submit" disabled>Αναζήτηση</button>
+    </form>
+    <section aria-labelledby="results-title">
+      <h2 id="results-title" hidden>Αποτελέσματα αναζήτησης</h2>
+      <p id="search-errors" class="error" role="alert"></p>
+      <p id="results-status" role="status"></p>
+      <ul id="results" class="rooms" role="list" hidden></ul>
+    </section>
+    <details class="usage">
+      <summary>Κανόνες χρήσης</summary>
+      <ul>
+        <li>Διάλεξε ώρα λήξης μετά την ώρα έναρξης.</li>
+        <li>Μέτρησε όλα τα άτομα της ομάδας, μαζί με εσένα. Η αίθουσα Α2 χωρά έως 4 άτομα και η Β1 έως 8.</li>
+        <li>Έλεγξε τα στοιχεία και πάτησε «Επιβεβαίωση κράτησης» για να ολοκληρώσεις τη διαδικασία.</li>
+        <li>Οι κρατήσεις είναι δοκιμαστικές και αποθηκεύονται στον φυλλομετρητή σου.</li>
+      </ul>
+    </details>
+    <img class="study-photo" src="library-study.png" width="1672" height="941"
+         alt="Κοινόχρηστα τραπέζια μελέτης με μπλε καθίσματα δίπλα στα ράφια της βιβλιοθήκης.">
+  </main>
+  <footer>Δοκιμαστικό σύστημα κρατήσεων</footer>
+</body>
+</html>

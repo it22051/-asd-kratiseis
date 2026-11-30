@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Κράτηση αίθουσας | Πανεπιστημιακή βιβλιοθήκη</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="booking">
+  <header>
+    <p>Πανεπιστημιακή βιβλιοθήκη</p>
+    <nav aria-label="Κύρια πλοήγηση">
+      <a href="index.html">Αναζήτηση αιθουσών</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Κράτηση αίθουσας</h1>
+    <p id="booking-error" class="error" role="alert"></p>
+    <section id="booking-details" aria-labelledby="booking-title" hidden>
+      <h2 id="booking-title">Στοιχεία κράτησης</h2>
+      <dl>
+        <dt>Αίθουσα</dt>
+        <dd id="room-name"></dd>
+        <dt>Ημερομηνία</dt>
+        <dd id="booking-date"></dd>
+        <dt>Ώρες</dt>
+        <dd id="booking-time"></dd>
+        <dt>Αριθμός ατόμων</dt>
+        <dd id="booking-people"></dd>
+      </dl>
+    </section>
+    <p id="booking-status" role="status"></p>
+    <button id="confirm" type="button" hidden>Επιβεβαίωση κράτησης</button>
+    <p><a id="back" href="index.html">Αναζήτηση αιθουσών</a></p>
+    <img class="study-photo" src="study-room.png" width="1672" height="941"
+         alt="Ενδεικτική αίθουσα μελέτης με τραπέζι, μπλε καθίσματα και γυάλινο διαχωριστικό.">
+  </main>
+  <footer>Δοκιμαστικό σύστημα κρατήσεων</footer>
+</body>
+</html>
