@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="el">
 <head>
@@ -14,9 +15,11 @@
       <a href="index.html">Αναζήτηση αιθουσών</a>
     </nav>
   </header>
+
   <main>
     <h1>Κράτηση αίθουσας</h1>
     <p id="booking-error" class="error" role="alert"></p>
+
     <section id="booking-details" aria-labelledby="booking-title" hidden>
       <h2 id="booking-title">Στοιχεία κράτησης</h2>
       <dl>
@@ -30,12 +33,33 @@
         <dd id="booking-people"></dd>
       </dl>
     </section>
+
+    <form id="booking-form" hidden>
+      <div class="fields">
+        <div>
+          <label for="booking-name">Ονοματεπώνυμο</label>
+          <input id="booking-name" type="text" required
+                 autocomplete="name">
+        </div>
+        <div>
+          <label for="booking-email">Email</label>
+          <input id="booking-email" type="email" required
+                 autocomplete="email">
+        </div>
+      </div>
+      <button id="confirm" type="submit">
+        Επιβεβαίωση κράτησης
+      </button>
+    </form>
+
     <p id="booking-status" role="status"></p>
-    <button id="confirm" type="button" hidden>Επιβεβαίωση κράτησης</button>
     <p><a id="back" href="index.html">Αναζήτηση αιθουσών</a></p>
-    <img class="study-photo" src="study-room.png" width="1672" height="941"
+
+    <img class="study-photo" src="study-room.png"
+         width="1672" height="941"
          alt="Ενδεικτική αίθουσα μελέτης με τραπέζι, μπλε καθίσματα και γυάλινο διαχωριστικό.">
   </main>
-  <footer>Δοκιμαστικό σύστημα κρατήσεων</footer>
+
+  <footer>Φοιτητική εργασία, δεν είναι επίσημη υπηρεσία</footer>
 </body>
 </html>
